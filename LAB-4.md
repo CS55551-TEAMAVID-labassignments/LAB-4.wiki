@@ -69,7 +69,7 @@ We have used a plugin in this assignment which is going to be used in project. T
 
  ![](https://github.com/CS55551-TEAMAVID-labassignments/LAB-4/blob/master/DOCUMENTATION/007.png)
 
-###PERFORMANCE
+### PERFORMANCE
 
 To check the performance of the application we have add extinction of y slow in chrome. Now run the application in chrome and click on the extinction. Then we get performance results for each page as shown below.
 Login page performance grade is c. 
@@ -93,6 +93,7 @@ The application is deployed in android and the results are present in the above 
 ### CONTRIBUTIONS
 
 Venkatesh Ponduri (29): 50%
+
 Sushmanth Makkena (18): 50%
 
 ### REFERENSES
